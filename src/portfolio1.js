@@ -32,7 +32,7 @@ const ME = {
       link: "https://github.com/shrutipachpor810/MentHER",
       icon: "👩‍💻",
       color: "#EC4899",
-      img: "/images/Menther.png"
+      img: "/images/Menther.jpeg"
     }
   ],
   education: [
